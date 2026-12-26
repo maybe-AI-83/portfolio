@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio Elia Zöller</title>
+<meta name="claude:search" content="Persönliche Portfolio-Website auf Deutsch, eine Seite für Bewerbungen um ein E-Commerce-Praktikum. Zeigt fünf Praxisprojekte mit Screenshots und Links, Kenntnisse, Zertifikate, Eckdaten zum Praktikum und Kontakt. Dunkles Petrol, Weiß und Koralle. Online-Lebenslauf, Bewerbungsseite, Projektmappe.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Hanken;src:url(fonts/hanken.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--deep:#0e3039;--bg:light-dark(#fff,#0a1f25);--ink:light-dark(#10262c,#eaf2f3);--soft:light-dark(#4a6067,#a9bfc4);--line:light-dark(#d3dcde,#28454d);--hot:#ff7352;--link:light-dark(#b23616,#ff9378)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Hanken,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.02;font-weight:650;letter-spacing:-.025em}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;font-weight:620;letter-spacing:-.02em}
+h3{font-size:clamp(25px,2.8vw,34px);line-height:1.12;font-weight:620;letter-spacing:-.015em}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1180px)/2))}
+.dark{background:var(--deep);color:#fff}
+.dark a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px}
+nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:650}
+.hero{padding-top:14px;padding-bottom:0;overflow:hidden}
+.hero>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,56px) 0}
+.me{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 22%;margin-bottom:24px}
+.hero p{font-size:clamp(18px,1.7vw,21px);line-height:1.45;margin:18px 0 28px;color:#d5e4e7;max-width:32em}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:620;text-decoration:none;border:1.5px solid #ffffff80}
+.dark .btn.main{background:var(--hot);border-color:var(--hot);color:#2a0d05}
+.pics{position:relative;aspect-ratio:1/.86}
+.pics img{position:absolute;border-radius:10px;box-shadow:0 18px 44px #0007}
+.pics img:nth-child(1){width:88%;right:-12%;top:0}
+.pics img:nth-child(2){width:80%;left:0;top:36%}
+.pics img:nth-child(3){width:30%;right:0;top:32%;border-radius:18px;border:5px solid #0a1c21}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff38}
+.facts div{padding:20px 20px 26px 0}
+dt{font-size:15px;color:#aec6cb}dd{font-size:19px;font-weight:600;line-height:1.3}
+.lead{max-width:38em;margin-top:14px;color:var(--soft)}
+article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4.5vw,64px);align-items:center;margin-top:clamp(52px,7vw,100px)}
+article:nth-of-type(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}article:nth-of-type(even) figure{order:2}
+.shot{position:relative;padding:0 9% 7% 0}
+.shot img:first-child{width:100%;border-radius:10px;border:1px solid var(--line)}
+.shot img+img{position:absolute;right:0;bottom:0;width:25%;border-radius:14px;border:4px solid #10262c}
+.ads{display:grid;grid-template-columns:1fr 1fr;gap:18px 5%;background:#f4d9cf;border-radius:10px;padding:7% 9% 0;overflow:hidden}
+.ads img{width:100%;border-radius:22px}.ads img:nth-child(n+3){border-radius:22px 22px 0 0}
+article p{margin:12px 0}
+article ul{padding-left:1.1em;margin:12px 0 18px}li{margin:5px 0}
+.tech{font-size:15px;color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;font-weight:620}.links a{padding:10px 0}
+.know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,88px);margin-top:36px}
+.know h3{font-size:22px;padding-bottom:10px;border-bottom:2px solid var(--hot);margin-bottom:12px}
+.know ul{list-style:none;padding:0}
+.about{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,8fr);gap:clamp(24px,5vw,72px);align-items:center;border-top:1px solid var(--line)}
+.about img{width:100%;border-radius:10px}
+.about p{margin-top:14px;max-width:40em}
+.firm .facts{margin-top:36px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.firm .lead{color:#d5e4e7}
+.contact{margin-top:32px;font-size:clamp(20px,3vw,32px);font-weight:620;overflow-wrap:anywhere}
+footer{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;padding:20px max(20px,calc((100vw - 1180px)/2));font-size:15px;color:var(--soft)}
+footer a{padding:12px 0}
+@media(max-width:820px){.hero>div,article,article:nth-of-type(even),.about{grid-template-columns:minmax(0,1fr)}article:nth-of-type(even) figure{order:0}.facts,.firm .facts{grid-template-columns:repeat(2,minmax(0,1fr))}.about img{max-width:220px}.pics{margin-bottom:8px}}
+@media(max-width:560px){.know{grid-template-columns:minmax(0,1fr)}nav a:first-child{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band dark hero">
+<nav aria-label="Seite"><a href="#start">Elia Zöller</a><a href="#projekte">Projekte</a><a href="#kenntnisse">Kenntnisse</a><a href="#praktikum">Praktikum</a><a href="#kontakt">Kontakt</a></nav>
+<div id="start"><section>
+<img class="me" src="img/elia.jpg" alt="Porträt von Elia Zöller">
+<h1>Elia Zöller</h1>
+<p>Angehender Kaufmann im E-Commerce (IHK) in Hamburg. Hier sind Projekte aus meiner Umschulung: Websites, ein Online-Shop und Google-Ads-Kampagnen.</p>
+<div class="btns"><a class="btn main" href="#projekte">Projekte ansehen</a><a class="btn" href="#kontakt">Kontakt</a></div>
+</section>
+<div class="pics" aria-hidden="true"><img src="img/ems.jpg" alt=""><img src="img/kjut-d-index.jpg" alt=""><img src="img/kjut-m-speisen.jpg" alt=""></div></div>
+<dl class="facts"><div><dt>Praktikum</dt><dd>07.06.2027 bis 01.02.2028</dd></div><div><dt>Umfang</dt><dd>Vollzeit, in Präsenz</dd></div><div><dt>Bisherige Gesamtnote</dt><dd>sehr gut</dd></div><div><dt>Zertifikate</dt><dd>6 aus Marketing, Analyse und Scrum</dd></div></dl>
+</header>
+<main>
+<section class="band" id="projekte"><h2>Fünf Projekte aus der Umschulung</h2>
+<p class="lead">Alle Projekte sind Übungs- und Schulprojekte. Bei jedem steht dabei, womit es gebaut ist.</p>
+
+<article><figure class="shot"><img src="img/kjut-d-index.jpg" alt="Startseite von Café Kjut am Desktop"><img src="img/kjut-m-listening-cafe.jpg" alt="Veranstaltungsseite von Café Kjut auf dem Smartphone"></figure>
+<div><h3>Café Kjut</h3><p>Website für ein fiktives Hamburger Frühstückscafé. Grundlage war mein eigenes Café-Konzept, das ich schon vor der Umschulung geschrieben hatte. Umgesetzt habe ich sie allein in einer Woche.</p>
+<ul><li>Sieben Seiten von der Speisekarte bis zur Tischanfrage, für Smartphone und Desktop angelegt</li><li>Kalender, in dem nur offene Tage mit freien Plätzen wählbar sind</li><li>Schriften lokal eingebunden statt über Google Fonts</li></ul>
+<p class="tech">HTML, CSS und Bootstrap 5 in Visual Studio Code. Einige Bilder sind KI-generiert.</p>
+<div class="links"><a href="https://maybe-ai-83.github.io/cafe_kjut/">Website öffnen</a><a href="https://github.com/maybe-AI-83/cafe_kjut">Code auf GitHub</a></div></div></article>
+
+<article><figure class="shot" style="padding:0"><img src="img/ems.jpg" alt="Startseite von Ems-Auszeit mit dem Satz Deine Auszeit auf der Ems"></figure>
+<div><h3>Ems-Auszeit</h3><p>Website für einen kontaktlosen Bootsverleih auf der Ems, mit Kajak, Kanadier und Extras zum Dazubuchen. Meine erste Website mit Figma: Der Firmenname war vorgegeben, Funktionen und Gestaltung sind von mir.</p>
+<ul><li>Der Ablauf ist in drei Schritten erklärt: online wählen, kontaktlos abholen, Natur genießen</li><li>Zusatzangebote wie Trockensack und Entdeckerbox direkt nach der Bootswahl</li></ul>
+<p class="tech">Figma Make (React, Vite, Tailwind CSS)</p>
+<div class="links"><a href="https://carry-window-31986734.figma.site/">Website öffnen</a><a href="https://github.com/maybe-AI-83/Ems-Auszeit">Code auf GitHub</a></div></div></article>
+
+<article><figure class="shot" style="padding:0"><img src="img/bby.jpg" alt="Startseite des Online-Shops BBY Bags"></figure>
+<div><h3>BBY Bags: Online-Shop</h3><p>Kleiner Shop für handgenähte Jacquard-Handtaschen, entstanden im Umschulungsbaustein Google Ads. Zum Shop gehören eine Markengeschichte und ein durchgehender Look.</p>
+<ul><li>Startseite, Shop, Über mich, Galerie und Kontakt</li><li>Eigene Produktfotos, mit KI in Szene gesetzt</li></ul>
+<p class="tech">Jimdo</p></div></article>
+
+<article><figure class="ads"><img src="img/ad1.jpg" alt="Demand-Gen-Anzeige für BBY Bags im YouTube-Feed"><img src="img/ad2.jpg" alt="Demand-Gen-Anzeige für BBY Bags in Google Discover"><img src="img/ad3.jpg" alt="Suchanzeige für die Anklebag"><img src="img/ad4.jpg" alt="Suchanzeige für die Knotbag"></figure>
+<div><h3>BBY Bags: Google Ads</h3><p>Drei Übungskampagnen für denselben Shop, konzipiert und im Google-Ads-Konto angelegt. Sie wurden nie geschaltet, deshalb gibt es keine Leistungsdaten.</p>
+<ul><li>Zwei Suchkampagnen und eine Demand-Gen-Kampagne</li><li>Anzeigengruppen nach Produkt, Design und Schnittform</li><li>Keywords, Zielgruppensignale, Anzeigentexte und Bilder</li></ul>
+<p class="tech">Vorschauen aus Google Ads: YouTube, Discover und Google-Suche. Taschen echt, Szenen und Personen KI-generiert.</p>
+<div class="links"><a href="https://github.com/maybe-AI-83/BBY-Bags/tree/main/portfolio/google-ads">Kampagnen ansehen</a></div></div></article>
+
+<article><figure class="shot"><img src="img/gb.jpg" alt="Produktseite der Herbstkiste im GreenBasket-Shop mit Bestellmaske"><img src="img/gb-m.jpg" alt="Dieselbe Produktseite auf dem Smartphone"></figure>
+<div><h3>GreenBasket</h3><p>Website und Shop für einen fiktiven Lieferdienst, der Gemüse von Bauern aus dem Hamburger Umland im Abo nach Hause bringt. Ein Gruppenprojekt über mehrere Bausteine, bei dem ich den Großteil umgesetzt habe.</p>
+<ul><li>Bestellmaske für drei Gemüsekisten, mit Liefergebiet, Abo-Modell und Lieferzeit</li><li>Landingpage für eine Instagram-Anzeige</li><li>Produktseiten, Gewinnspiel und Kontaktformular</li></ul>
+<p class="tech">WordPress und WooCommerce. Die Seite wurde vom Dozenten verwaltet, deshalb gibt es hier keinen Link.</p></div></article>
+</section>
+
+<section class="band" id="kenntnisse" style="border-top:1px solid var(--line)"><h2>Was ich mitbringe</h2>
+<div class="know">
+<div><h3>Marketing und Analyse</h3><ul><li>SEO, Google Ads, Social Media, Content Marketing</li><li>Google Analytics und Tag Manager</li><li>Meta Business Suite (Grundlagen)</li></ul></div>
+<div><h3>Web, Shop und Design</h3><ul><li>HTML, CSS, SCSS und Bootstrap (Grundlagen)</li><li>WordPress, WooCommerce, Jimdo, Wix (Grundlagen)</li><li>Figma (Grundlagen), Photoshop, Illustrator, Canva</li></ul></div>
+<div><h3>Zertifikate 2026</h3><ul><li>Professional Scrum Master I, Scrum.org</li><li>Webmasters Europe: Content Marketing, Social Media, SEO, PPC / Google Ads, Web Analytics</li></ul></div>
+<div><h3>Bis zum Praktikum kommt dazu</h3><ul><li>Onlinevertrieb, Onlinemarketing und Webanalyse im E-Commerce</li><li>Fallstudie Online-Shop</li><li>Buchhaltung, Kosten- und Leistungsrechnung</li></ul></div>
+</div></section>
+
+<section class="band about"><img src="img/elia.jpg" alt="Elia Zöller"><div><h2>Über mich</h2>
+<p>Seit Februar 2026 mache ich die Umschulung zum Kaufmann im E-Commerce am College Berufliche Weiterbildung (CBW) in Hamburg.</p>
+<p>Aus meinen früheren Tätigkeiten bringe ich Erfahrung in Teamführung, Warenwirtschaft und Kundenservice mit. In meiner Freizeit produziere ich Musik mit Ableton Live und Logic.</p></div></section>
+
+<section class="band dark firm" id="praktikum"><h2>Praktikum in Ihrem Betrieb</h2>
+<p class="lead">Das Praktikum ist die betriebliche Lernphase meiner Umschulung. In dieser Zeit bearbeite ich eine eigenständige Aufgabe aus Ihrem E-Commerce für die IHK-Prüfung.</p>
+<dl class="facts"><div><dt>Zeitraum</dt><dd>07.06.2027 bis 01.02.2028</dd></div><div><dt>Umfang</dt><dd>120 Tage, 5-Tage-Woche</dd></div><div><dt>Kosten</dt><dd>Für den Betrieb kostenneutral</dd></div></dl></section>
+<section class="band" id="kontakt"><h2>Ich freue mich auf Ihre Nachricht</h2>
+<p class="contact"><a href="mailto:elia-zoeller@web.de">elia-zoeller@web.de</a></p></section>
+</main>
+<footer>Elia Zöller, Hamburg <a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></footer>
+</body></html>
